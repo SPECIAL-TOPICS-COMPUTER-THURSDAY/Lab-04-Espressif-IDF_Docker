@@ -68,3 +68,7 @@ idf.py qemu monitor
 10. stop emulator
 
 กด `ctrl+]`
+
+
+11. ผลการทดลอง 
+![alt text](<สกรีนช็อต 2025-07-24 123434.png>)
