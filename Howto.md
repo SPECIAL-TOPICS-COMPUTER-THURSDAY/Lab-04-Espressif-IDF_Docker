@@ -7,8 +7,6 @@ git clone
 ```
 
 2. ใน terminal รันคำสั่งนี้ 
-
-``` bash
 docker-compose up -d
 ```
 
